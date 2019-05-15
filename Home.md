@@ -34,3 +34,12 @@ print ("The button works!")
 
 sleep(0.1)
 
+
+
+1-15 maijam
+
+komanda:Mtiss 
+komandas nosaukums-zvans
+saja projekta velos izveidot zvanu ar raspberry palidzibu kas spetu dot majas ipasniekam zinu , kad pie durvim kads zvana
+un velas tikt ieksa. si doma man piesaistija jo uzskatu ka tas ir vajadzigs katrai majai. tas palidzetu cilvekiem kuri iezi celo ,strada darza vie citas iestades un vienkarsi kurliem cilvekiem.
+mans plans: izveidot durvu zvanu kas nosutitu zinu uz telefona aplikaciju.
