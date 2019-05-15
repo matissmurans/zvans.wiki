@@ -1,4 +1,4 @@
-1.nedēļa 21.-28. aprilis.
+[Untitled.png](Untitled.png)1.nedēļa 21.-28. aprilis.
 
 plāns.
 izveidot durvju zvanu kas būs savienot ar raspberry pi un nodods ienākošās ziņas tālāk uz web saitu kur tu varēsi to redzēt jebkurā vietā kur tu būtu.
@@ -26,7 +26,7 @@ GPIO.setup(18, GPIO.IN, pull_up_down=GPIO.PUD_UP)
 
 while True:
 
-input_state = GPIO.input(18)
+input_state = GPIO.input(18)![Untitled.png](Untitled.png)
 
 if input_state == False:
 
