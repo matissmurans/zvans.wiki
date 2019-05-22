@@ -86,7 +86,7 @@ sleep(0.1)
 
 **1.** ir izveidota prezentacija un tas noformejums.
 
-**2.** nespeju tam sagatavoties, to nevar paredzet kads skolotajam pus noskanojums.
+**2.** nespeju tam sagatavoties, to nevar paredzet kads skolotajam bus noskanojums.
 
 **3.** runa ir sagatavota un pardomata prezentesanai.
 
